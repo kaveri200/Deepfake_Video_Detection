@@ -1,0 +1,337 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #040b14;
+    color: #dff7f6;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    width: 100%;
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #082044, #05152c);
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #00eaff;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 40px auto;
+    color: #b7dbe0;
+    line-height: 1.5;
+}
+
+/* Glowing Button */
+.btn-glow {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #00eaff;
+    color: #042a33;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(68, 242, 215, 0.7);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-glow:hover {
+    box-shadow: 0 0 25px rgba(68, 242, 215, 1);
+    transform: scale(1.05);
+}
+
+/* ================= FEATURES SECTION ================= */
+.features-section {
+    background: #0c0f16;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.features-section h2 {
+    color: #00eaff;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Feature Card */
+.feature-card {
+    background: #131820;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+    border: 1px solid rgba(70, 243, 207, 0.15);
+    transition: 0.3s;
+}
+
+.feature-card h3 {
+    color: #00eaff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #b7dbe0;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #46f3cf;
+}
+/*---------------------------------upload page css-----------------*/
+/* ================= UPLOAD PAGE HEADER ================= */
+.upload-hero {
+    text-align: center;
+    padding: 80px 20px 20px;
+    background: linear-gradient(180deg, #082044, #05152c);
+}
+
+.upload-hero h1 {
+    font-size: 38px;
+    color: #00eaff;
+    margin-bottom: 10px;
+}
+
+.upload-hero p {
+    font-size: 18px;
+    color: #b7dbe0;
+}
+
+/* ================= UPLOAD FORM ================= */
+.upload-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+.upload-box {
+    background: #0b1320;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(68, 242, 215, 0.25);
+    text-align: center;
+    width: 450px;
+}
+
+.upload-area {
+    display: block;
+    padding: 25px;
+    border: 2px dashed #00eaff;
+    color: #00eaff;
+    cursor: pointer;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    background: rgba(66, 245, 209, 0.05);
+}
+
+.upload-area input {
+    display: none;
+}
+
+.btn-submit {
+    background: #00eaff;
+    color: #042a33;
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(66, 245, 209, 0.5);
+}
+
+.supported-text {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #a8cfd6;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background: #060b13;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-box h3 {
+    color: #00eaff;
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    color: #9dbcc6;
+    font-size: 14px;
+}
+/*-----------------------------------result page css--------------*/
+/* ================= RESULT PAGE HEADER ================= */
+.result-header {
+    padding: 50px 20px 10px;
+    background: linear-gradient(180deg, #082044, #05152c);
+    text-align: center;
+}
+
+.result-header h1 {
+    color: #00eaff;
+    font-size: 36px;
+}
+
+/* ================= RESULT CONTAINER ================= */
+.result-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 20px;
+}
+
+/* RESULT CARD */
+.result-card {
+    background: #0c1220;
+    padding: 50px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.fake-text {
+    color: #ff4d4d;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.real-text {
+    color: #00eaff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.confidence-text {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #b7dbe0;
+}
+
+/* PIE CHART SECTION */
+.result-chart img {
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+/*-----------------------------------------------------------------*/
+/* ================= DETAILS HEADER ================= */
+.details-header {
+    padding: 50px 20px 10px;
+    background: linear-gradient(180deg, #082044, #05152c);
+    text-align: center;
+}
+
+.details-header h1 {
+    color: #00eaff;
+    font-size: 34px;
+}
+
+/* ================= TOP METRICS ================= */
+.metrics-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 50px 20px;
+}
+
+.metric-box {
+    text-align: center;
+}
+
+.metric-box h3 {
+    color: #00eaff;
+    font-size: 16px;
+}
+
+.metric-box p {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ================= FRAMES TITLE ================= */
+.frames-title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.frames-title h2 {
+    color: #00eaff;
+    font-size: 30px;
+}
+
+.frames-title p {
+    color: #b7dbe0;
+}
+
+/* ================= FRAMES GRID ================= */
+.frames-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 220px);
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.frame-box img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(0,234,255,0.05);
+    color: #00eaff;
+    padding: 10px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    z-index: 999;
+    border: 1px solid rgba(0,234,255,0.4);
+    transition: 0.25s ease;
+}
+
+.back-btn:hover {
+    background: #00eaff;
+    box-shadow: 0 0 18px rgba(43, 255, 177, 1);
+    transform: translateY(-2px);
+}
+
