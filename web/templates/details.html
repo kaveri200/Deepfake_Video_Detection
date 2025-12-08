@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Details</title>
+
+    <style>
+        body {
+            background: #04121f;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #dff7f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .details-header {
+            padding: 50px 20px 10px;
+            text-align: center;
+            background: linear-gradient(180deg, #082044, #05152c);
+        }
+
+        .details-header h1 {
+            color: #00eaff;
+            font-size: 34px;
+        }
+
+        .metrics-container {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            padding: 40px 20px;
+        }
+
+        .metric-box h3 {
+            color: #00eaff;
+            font-size: 16px;
+        }
+
+        .metric-box p {
+            font-size: 26px;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        .frames-title {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .frames-title h2 {
+            color: #00eaff;
+            font-size: 30px;
+        }
+
+        .frames-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 220px);
+            gap: 20px;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .frames-grid img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .upload-btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #00eaff;
+            color: #04121f;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 40px auto 60px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .upload-btn:hover {
+            background: #2dd5b7;
+        }
+
+        .btn-container {
+            text-align: center;
+        }
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: #00eaff;
+            color: #00111a;
+            padding: 10px 18px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+            z-index: 999;
+            box-shadow: 0 0 10px rgba(43, 255, 177, 0.4);
+            transition: 0.25s ease;
+         }
+
+        .back-btn:hover {
+            background: #24e6a0;
+            box-shadow: 0 0 18px rgba(43, 255, 177, 1);
+            transform: translateY(-2px);
+        }
+
+    </style>
+</head>
+
+<body>
+<!-- BACK BUTTON -->
+<a href="javascript:history.back()" class="back-btn">⟵ Back</a>
+
+<section class="details-header">
+    <h1>Analysis Details</h1>
+</section>
+
+<section class="metrics-container">
+    <div class="metric-box">
+        <h3>FRAMES ANALYZED</h3>
+        <p>{{ frames_count }}</p>
+    </div>
+
+    <div class="metric-box">
+        <h3>PROCESSING TIME</h3>
+        <p>{{ processing_time }}s</p>
+    </div>
+
+    <div class="metric-box">
+        <h3>MODEL CONFIDENCE</h3>
+        <p>{{ confidence_percent }}%</p>
+    </div>
+</section>
+
+<section class="frames-title">
+    <h2>Analyzed Frames</h2>
+    <p>The most important frames extracted from the video</p>
+</section>
+
+<section class="frames-grid">
+    {% for frame in frames %}
+        <div>
+            <img src="{{ url_for('static', filename='frames/' ~ frame) }}?v={{ loop.index }}">
+        </div>
+    {% endfor %}
+</section>
+
+<div class="btn-container">
+    <a href="/upload" class="upload-btn">Upload Another Video</a>
+</div>
+
+</body>
+
+
+</html>

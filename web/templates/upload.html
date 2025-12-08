@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Video - DeepFake Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<!-- BACK BUTTON -->
+<a href="javascript:history.back()" class="back-btn">⟵ Back</a>
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="upload-hero">
+    <h1>Detect DeepFake Videos</h1>
+    <p>Upload your video for AI-powered analysis to detect potential manipulation.</p>
+</section>
+
+<!-- ================= UPLOAD BOX ================= -->
+<section class="upload-container">
+    <form action="{{ url_for('predict') }}" method="POST" enctype="multipart/form-data" class="upload-box">
+
+        <label class="upload-area">
+            <span>Choose Video</span>
+            <input type="file" name="file" required>
+        </label>
+
+        <button type="submit" class="btn-submit">Analyze Video</button>
+
+        <p class="supported-text">Supported formats: MP4, AVI, MOV (Max size: 100MB)</p>
+    </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-box">
+        <h3>About Us</h3>
+        <p>We are dedicated to detecting and preventing deepfake videos using advanced AI technology.</p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p>contact@deepfakedetect.ai</p>
+        <p>GitHub</p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Legal</h3>
+        <p>Privacy Policy</p>
+        <p>Terms of Service</p>
+    </div>
+</footer>
+
+</body>
+</html>

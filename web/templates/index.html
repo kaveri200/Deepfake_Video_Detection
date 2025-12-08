@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>True Vision - DeepFake Video Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<!-- BACK BUTTON -->
+<a href="javascript:history.back()" class="back-btn">⟵ Back</a>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>True Vision - DeepFake Video Detection</h1>
+        <p>
+            Protect yourself from digital deception with our state-of-the-art deepfake detection 
+            technology. Upload your video and get instant analysis powered by advanced AI.
+        </p>
+
+        <a href="{{ url_for('upload_page') }}" class="btn-glow">START DETECTION</a>
+    </div>
+</section>
+
+<!-- ================= FEATURES SECTION ================= -->
+<section class="features-section">
+    <h2>KEY FEATURES</h2>
+
+    <div class="features-container">
+
+        <div class="feature-card">
+            <h3>HIGH ACCURACY</h3>
+            <p>Our advanced AI model achieves industry-leading accuracy in detecting manipulated videos.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>REAL-TIME ANALYSIS</h3>
+            <p>Get instant results with our efficient processing system and detailed analysis.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>USER-FRIENDLY</h3>
+            <p>Simple upload process and clean, intuitive interface for smooth usage.</p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

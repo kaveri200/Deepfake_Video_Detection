@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            background: #06121e;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .result-header {
+            text-align: center;
+            padding: 40px 0 10px;
+        }
+
+        .result-header h1 {
+            font-size: 38px;
+            color: #00eaff;
+            font-weight: 700;
+        }
+
+        .result-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 40px 20px;
+        }
+
+        .result-card {
+            background: #0b1d2b;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(43, 255, 177, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+
+        .fake-text {
+            color: #ff4d4d;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .real-text {
+            color: #2bffb1;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .result-chart img {
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+        }
+
+        .details-button-container {
+            text-align: center;
+            margin: 30px 0 60px;
+        }
+
+        .details-btn {
+            background: #00eaff;
+            color: #042a33;
+            padding: 14px 32px;
+            font-size: 20px;
+            border-radius: 12px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.25s ease;
+            box-shadow: 0 0 12px rgba(43, 255, 177, 0.6);
+        }
+
+        .details-btn:hover {
+            background: #00eaff;
+            box-shadow: 0 0 20px rgba(43, 255, 177, 1);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+<!-- BACK BUTTON -->
+<a href="javascript:history.back()" class="back-btn">⟵ Back</a>
+
+<section class="result-header">
+    <h1>Analysis Result</h1>
+</section>
+
+<section class="result-container">
+
+    <!-- LEFT SIDE -->
+    <div class="result-card">
+        {% if label == "FAKE" %}
+            <h2 class="fake-text">FAKE</h2>
+        {% else %}
+            <h2 class="real-text">REAL</h2>
+        {% endif %}
+    </div>
+
+    <!-- RIGHT SIDE PIE CHART -->
+    <div class="result-chart">
+        <img src="{{ url_for('static', filename=chart_url) }}" alt="Confidence Pie Chart">
+    </div>
+
+</section>
+
+<div class="details-button-container">
+    <a href="/details" class="details-btn">View Detailed Analysis</a>
+</div>
+
+</body>
+</html>
